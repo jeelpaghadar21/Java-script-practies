@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number sorting</title>
+    <script src="numbersorting.js"></script>
+  </head>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      margin-top: 50px;
+    }
+    input {
+      padding: 10px;
+      margin: 10px;
+      width: 150px;
+    }
+    button {
+      padding: 10px 15px;
+      margin: 5px;
+      cursor: pointer;
+    }
+    #numbersorting {
+      margin-top: 20px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+  </style>
+  <body>
+    <input type="check" id="num" placeholder="number" />
+    <br />
+
+    <button onclick="sorting()">Click</button>
+
+    <h1 id="array"></h1>
+    <h1 id="acsending"></h1>
+    <h1 id="descending"></h1>
+  </body>
+</html>
